@@ -1,0 +1,51 @@
+{
+  "ours": {
+    "title": "Ours (FSV-Net / freq-forensics)",
+    "items": {
+      "ri1": "real",
+      "fi1": "fake",
+      "rv1": "real",
+      "rv2": "real",
+      "fv1": "fake",
+      "fv2": "fake"
+    }
+  },
+  "chatgpt": {
+    "title": "ChatGPT (GPT-5.x)",
+    "_source": "screenshots research-outputs-screenshots/*-chatgpt.png",
+    "items": {
+      "ri1": "real",
+      "fi1": "fake",
+      "rv1": "real",
+      "rv2": "uncertain",
+      "fv1": "real",
+      "fv2": "real"
+    }
+  },
+  "claude": {
+    "title": "Claude",
+    "_source": "screenshots research-outputs-screenshots/*-claude.png",
+    "_note": "fi1 read as uncertain: 'it looks real, and it might still be fake'",
+    "items": {
+      "ri1": "real",
+      "fi1": "uncertain",
+      "rv1": "real",
+      "rv2": "real",
+      "fv1": "fake",
+      "fv2": "real"
+    }
+  },
+  "gemini": {
+    "title": "Gemini",
+    "_source": "screenshots research-outputs-screenshots/*-gemini.png",
+    "_note": "every FAKE comes from a SynthID watermark lookup, not from analysis; every genuine clip returns Inconclusive",
+    "items": {
+      "ri1": "uncertain",
+      "fi1": "fake",
+      "rv1": "uncertain",
+      "rv2": "uncertain",
+      "fv1": "fake",
+      "fv2": "fake"
+    }
+  }
+}

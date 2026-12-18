@@ -1,0 +1,50 @@
+# ---- datasets: never committed (10+ GB, redistribution-restricted) ----
+data/
+newdataset/
+hackathon-dataset/
+baselines/frames/
+baselines/crops/
+*.zip
+
+# ---- third-party code: vendored upstream repos keep their own history/licence ----
+baselines/repos/
+deepfake_chapter/source_material/
+
+# ---- trained weights and extracted features (regenerate with scripts/) ----
+features/
+models/*.pkl
+models/*.joblib
+models/*.pt
+models/*.pth
+models/*.h5
+models/*.onnx
+*.npy
+*.npz
+
+# ---- build output ----
+dist/
+plugin_zips/
+release/
+node_modules/
+
+# ---- secrets ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- editor / os ----
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*

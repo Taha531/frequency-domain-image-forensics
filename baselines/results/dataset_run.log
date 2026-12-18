@@ -1,0 +1,6 @@
+200 images at 256x256
+mesonet             accuracy 0.530  AUC 0.496  mean p(real)=0.221 p(fake)=0.254
+cnndetection        accuracy 0.510  AUC 0.545  mean p(real)=0.012 p(fake)=0.029
+communityforensics  accuracy 0.510  AUC 0.570  mean p(real)=0.049 p(fake)=0.081
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+hfvit               accuracy 0.100  AUC 0.025  mean p(real)=0.795 p(fake)=0.218

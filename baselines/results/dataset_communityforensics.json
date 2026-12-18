@@ -1,0 +1,8 @@
+{
+  "engine": "communityforensics",
+  "n": 200,
+  "accuracy": 0.51,
+  "auc": 0.5699,
+  "mean_p_on_real": 0.049,
+  "mean_p_on_fake": 0.0813
+}

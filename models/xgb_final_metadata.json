@@ -1,0 +1,21 @@
+{
+  "model": "xgboost_final_check",
+  "test_auc": 0.7944772082606346,
+  "train_auc": 0.9371078564923585,
+  "gap": 0.1426306482317239,
+  "cv_auc": 0.7953017526370385,
+  "cv_std": 0.00335056983948566,
+  "gap_clean": true,
+  "best_config": {
+    "n_estimators": 400,
+    "max_depth": 9,
+    "learning_rate": 0.05,
+    "subsample": 0.75,
+    "colsample_bytree": 0.75,
+    "min_child_weight": 5,
+    "reg_lambda": 2.0,
+    "reg_alpha": 0.3
+  },
+  "mlp_benchmark": 0.7998,
+  "beats_mlp_cleanly": false
+}

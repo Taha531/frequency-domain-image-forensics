@@ -1,0 +1,8 @@
+{
+  "engine": "cnndetection",
+  "n": 200,
+  "accuracy": 0.51,
+  "auc": 0.5451,
+  "mean_p_on_real": 0.0119,
+  "mean_p_on_fake": 0.0285
+}

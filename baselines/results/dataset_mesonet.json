@@ -1,0 +1,8 @@
+{
+  "engine": "mesonet",
+  "n": 200,
+  "accuracy": 0.53,
+  "auc": 0.4958,
+  "mean_p_on_real": 0.2212,
+  "mean_p_on_fake": 0.2537
+}

@@ -1,0 +1,12 @@
+{
+  "model": "mlp_pytorch",
+  "test_auc": 0.7997883722591245,
+  "best_architecture": [
+    512,
+    256,
+    128,
+    64
+  ],
+  "feature_count": 41,
+  "device": "cuda"
+}

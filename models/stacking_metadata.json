@@ -1,0 +1,20 @@
+{
+  "model": "stacking_ensemble",
+  "test_auc": 0.7879606660748723,
+  "base_models": [
+    "xgboost",
+    "lightgbm",
+    "random_forest"
+  ],
+  "individual_test_aucs": {
+    "xgboost": 0.7845561184405195,
+    "lightgbm": 0.7675068158396849,
+    "random_forest": 0.7659380095299315
+  },
+  "meta_coefficients": {
+    "xgboost": 5.95390081158608,
+    "lightgbm": -2.3904955530363092,
+    "random_forest": 1.6139703642841994
+  },
+  "feature_count": 41
+}

@@ -1,0 +1,8 @@
+{
+  "engine": "hfvit",
+  "n": 200,
+  "accuracy": 0.1,
+  "auc": 0.0253,
+  "mean_p_on_real": 0.7951,
+  "mean_p_on_fake": 0.2179
+}

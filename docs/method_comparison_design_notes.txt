@@ -1,0 +1,53 @@
+DESIGN NOTES - Stage 1 rebuild: multi-method comparison
+==========================================================
+
+Goal: instead of committing to one frequency-analysis recipe, extract several
+genuinely DIFFERENT families of forensic features, measure each one's AUC on
+the same real/fake split, and only carry forward what actually separates the
+classes. No generator metadata available, so this is a flat real-vs-fake
+comparison, not a per-generator breakdown.
+
+Method families to implement (each must capture something the others can't):
+-------------------------------------------------------------------------------
+1. Whole-image 2D DCT (radial AC mask)     - KEEP from previous stage as baseline
+   for comparison continuity. AUC 0.545 already known for ac_energy.
+
+2. Radial FFT spectrum (binned by frequency ring)
+   - Different from whole-image DCT: explicit frequency-vs-radius profile,
+     not a single low/high split. Captures periodic upsampling spikes at
+     specific frequencies that a single AC-energy scalar would average away.
+   - This is the method that worked well (97% on diffusion) in the other
+     project's spatial pipeline - re-implementing it here so it's validated
+     independently and consistently with everything else in THIS repo.
+
+3. Block-wise DCT (8x8, JPEG-style blocks)
+   - Different from whole-image DCT: localized, not global. Many generator
+     upsampling artifacts are periodic at small block scales and get
+     diluted into noise by a whole-image transform but show up clearly
+     per-block.
+
+4. Noise residual energy (image minus denoised version)
+   - Different from all DCT/FFT variants: captures sensor noise pattern
+     presence/absence rather than frequency content directly. Real camera
+     sensors leave a characteristic noise floor; many generators either lack
+     this or have a different, more uniform noise signature.
+   - Implementation: img - median_filter(img) or img - gaussian_blur(img),
+     then measure energy of the residual.
+
+5. Local Binary Pattern (LBP) texture histogram
+   - Different from all the above: a spatial-domain texture descriptor, not
+     frequency-domain at all, included as a deliberate "control" - if LBP
+     beats all frequency methods, that's an important finding in itself
+     (suggests the discriminative signal is textural, not spectral).
+
+6. RGB channel histogram statistics (mean/std/skew/kurtosis per channel)
+   - Cheap baseline / control. Already informally similar to what's in the
+     other project. Included so we have a true "non-frequency" floor to
+     compare everything else against.
+
+Each method's validity will be checked the same way as the original DCT fix:
+build a small synthetic test where the SPECIFIC thing that method claims to
+detect is present, confirm the method's AUC is high on that synthetic case
+BEFORE trusting it as "ready to run on the real 140k dataset." This is the
+same discipline that caught the original whole-image DCT bug - cheap to do,
+expensive to skip.

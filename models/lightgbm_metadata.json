@@ -1,0 +1,17 @@
+{
+  "model": "lightgbm",
+  "test_auc": 0.7867971879559624,
+  "train_auc": 0.9079637782297255,
+  "gap": 0.12116659027376309,
+  "cv_auc": 0.7895448564266708,
+  "cv_std": 0.0025856082622496856,
+  "best_config": {
+    "n_estimators": 300,
+    "num_leaves": 127,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_samples": 20
+  },
+  "feature_count": 41
+}

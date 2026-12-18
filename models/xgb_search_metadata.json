@@ -1,0 +1,171 @@
+{
+  "model": "xgboost_searched",
+  "test_auc": 0.800838904363974,
+  "train_auc": 0.9875421610774808,
+  "gap": 0.18670325671350685,
+  "cv_auc": 0.799137495243028,
+  "cv_std": 0.0030773696020652682,
+  "best_config": {
+    "n_estimators": 250,
+    "max_depth": 10,
+    "learning_rate": 0.1,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 2,
+    "reg_lambda": 1.0,
+    "reg_alpha": 0.1
+  },
+  "n_configs_searched": 30,
+  "all_results_top10": [
+    {
+      "config": {
+        "n_estimators": 250,
+        "max_depth": 10,
+        "learning_rate": 0.1,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 2,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.1
+      },
+      "cv_mean": 0.799137495243028,
+      "cv_std": 0.0030773696020652682,
+      "time": 31.9
+    },
+    {
+      "config": {
+        "n_estimators": 300,
+        "max_depth": 10,
+        "learning_rate": 0.05,
+        "subsample": 0.6,
+        "colsample_bytree": 0.7,
+        "min_child_weight": 3,
+        "reg_lambda": 2.0,
+        "reg_alpha": 0.0
+      },
+      "cv_mean": 0.7953936336474149,
+      "cv_std": 0.0031915381251075305,
+      "time": 37.8
+    },
+    {
+      "config": {
+        "n_estimators": 400,
+        "max_depth": 8,
+        "learning_rate": 0.07,
+        "subsample": 0.75,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 2,
+        "reg_lambda": 2.0,
+        "reg_alpha": 0.5
+      },
+      "cv_mean": 0.7949657351346723,
+      "cv_std": 0.0033628701896233253,
+      "time": 60.6
+    },
+    {
+      "config": {
+        "n_estimators": 300,
+        "max_depth": 9,
+        "learning_rate": 0.05,
+        "subsample": 0.8,
+        "colsample_bytree": 0.65,
+        "min_child_weight": 1,
+        "reg_lambda": 2.0,
+        "reg_alpha": 0.5
+      },
+      "cv_mean": 0.7943745468410084,
+      "cv_std": 0.0035718029669679287,
+      "time": 33.9
+    },
+    {
+      "config": {
+        "n_estimators": 250,
+        "max_depth": 9,
+        "learning_rate": 0.08,
+        "subsample": 0.65,
+        "colsample_bytree": 0.7,
+        "min_child_weight": 2,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.5
+      },
+      "cv_mean": 0.7928112430621856,
+      "cv_std": 0.0030590145767470573,
+      "time": 25.4
+    },
+    {
+      "config": {
+        "n_estimators": 300,
+        "max_depth": 10,
+        "learning_rate": 0.1,
+        "subsample": 0.7,
+        "colsample_bytree": 0.75,
+        "min_child_weight": 10,
+        "reg_lambda": 0.5,
+        "reg_alpha": 0.0
+      },
+      "cv_mean": 0.792267189834502,
+      "cv_std": 0.0030440047576601693,
+      "time": 25.3
+    },
+    {
+      "config": {
+        "n_estimators": 200,
+        "max_depth": 10,
+        "learning_rate": 0.1,
+        "subsample": 0.8,
+        "colsample_bytree": 0.75,
+        "min_child_weight": 7,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.5
+      },
+      "cv_mean": 0.7921715236577052,
+      "cv_std": 0.002928071084743144,
+      "time": 21.2
+    },
+    {
+      "config": {
+        "n_estimators": 200,
+        "max_depth": 10,
+        "learning_rate": 0.05,
+        "subsample": 0.75,
+        "colsample_bytree": 0.7,
+        "min_child_weight": 3,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.5
+      },
+      "cv_mean": 0.7917025603919378,
+      "cv_std": 0.0035055369104461847,
+      "time": 28.9
+    },
+    {
+      "config": {
+        "n_estimators": 400,
+        "max_depth": 10,
+        "learning_rate": 0.03,
+        "subsample": 0.75,
+        "colsample_bytree": 0.65,
+        "min_child_weight": 10,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.1
+      },
+      "cv_mean": 0.7916303221584938,
+      "cv_std": 0.0030684295326079197,
+      "time": 41.8
+    },
+    {
+      "config": {
+        "n_estimators": 250,
+        "max_depth": 10,
+        "learning_rate": 0.08,
+        "subsample": 0.6,
+        "colsample_bytree": 0.65,
+        "min_child_weight": 7,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.0
+      },
+      "cv_mean": 0.7914621779212185,
+      "cv_std": 0.0029973670810363256,
+      "time": 24.7
+    }
+  ]
+}

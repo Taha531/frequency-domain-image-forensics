@@ -1,0 +1,25 @@
+{
+  "winner": "xgboost",
+  "winner_test_auc": 0.7822920990337425,
+  "winner_train_auc": 0.8790635223031733,
+  "winner_train_test_gap": 0.09677142326943078,
+  "rf_test_auc": null,
+  "feature_count": 41,
+  "kept_families": [
+    "radial_fft_spectrum",
+    "lbp_texture",
+    "whole_image_dct"
+  ],
+  "train_size": 112001,
+  "test_size": 28001,
+  "xgb_params": {
+    "n_estimators": 250,
+    "max_depth": 8,
+    "learning_rate": 0.05,
+    "subsample": 0.7,
+    "colsample_bytree": 0.7,
+    "min_child_weight": 3,
+    "eval_metric": "auc",
+    "random_state": 42
+  }
+}

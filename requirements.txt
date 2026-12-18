@@ -1,0 +1,13 @@
+pillow
+pandas
+tqdm
+numpy
+scipy
+pywavelets
+piexif
+opencv-python
+torch
+torchvision
+matplotlib
+seaborn
+scikit-learn
