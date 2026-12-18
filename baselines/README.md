@@ -3,6 +3,8 @@
 Four detectors run on the same six demo items as our own app, with no retraining and
 with the authors' own released weights.
 
+> **Attribution.** "Our app" below means the detection platform, which is my own work. Its **video** verdicts come from **FSV-Net**, created by [Surya Satvik](https://github.com/SuryaSatvik/Deepfake-Detection) (MIT, (c) 2026 Surya Satvik), which the platform wraps as an installable plugin. My contribution to FSV-Net itself is confidence calibration, selective prediction and a video robustness fine-tuning script.
+
 | engine | model | source of weights |
 |---|---|---|
 | `mesonet` | Meso4 — Afchar et al., WIFS 2018 | `DariusAf/MesoNet`, `Meso4_DF.h5` |

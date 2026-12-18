@@ -112,9 +112,11 @@ Datasets and trained weights are not in this repository — the images are ~10 G
 
 ## Baseline comparison
 
-A manual spot-check of this project's video model (FSV-Net) against published detectors and general-purpose multimodal models, on 6 hand-picked clips — 3 real, 3 fake:
+A manual spot-check of **FSV-Net** against published detectors and general-purpose multimodal models, on 6 hand-picked clips — 3 real, 3 fake.
 
-| | Ours (FSV-Net) | MesoNet (WIFS'18) | CNNDetection (CVPR'20) | Community Forensics (CVPR'25) | HF ViT | ChatGPT | Claude | Gemini |
+> **Attribution:** FSV-Net is not this project's model. It was created by **[Surya Satvik](https://github.com/SuryaSatvik/Deepfake-Detection)** (MIT, © 2026 Surya Satvik), who authored the architecture and the CFX explanation layer. My contribution to it is confined to three files — confidence calibration, selective prediction, and a video robustness fine-tuning script. It is included here because it is the video detector this project's evaluation harness was run against, not as work of mine.
+
+| | FSV-Net (Surya Satvik) | MesoNet (WIFS'18) | CNNDetection (CVPR'20) | Community Forensics (CVPR'25) | HF ViT | ChatGPT | Claude | Gemini |
 |---|---|---|---|---|---|---|---|---|
 | Correct | **6/6** | 3/6 | 3/6 | 3/6 | 3/6 | 3/6 | 4/6 | 3/6 |
 
@@ -148,4 +150,4 @@ This work was produced as research at the Centre for Information Security, Foren
 }
 ```
 
-**Not covered by this licence:** the datasets (not redistributed here, each carries its own terms) and the third-party detectors used for comparison — MesoNet, CNNDetection and Community Forensics — which remain under their own licences and are excluded from this repository.
+**Not covered by this licence:** the datasets (not redistributed here, each carries its own terms) and the third-party detectors used for comparison — **FSV-Net (MIT, © 2026 Surya Satvik)**, MesoNet, CNNDetection and Community Forensics — which remain under their own licences and are excluded from this repository.
