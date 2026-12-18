@@ -130,3 +130,22 @@ A manual spot-check of this project's video model (FSV-Net) against published de
 ## Related
 
 The full web application built on top of this research — upload, multi-model analysis, explainability panels, calibrated verdicts and PDF reporting — lives in a separate repository.
+
+---
+
+## Licence and attribution
+
+Copyright (c) 2025-2026 Taha Hussain. Released under the [MIT Licence](LICENSE) — free to use, modify and redistribute with attribution and the copyright notice retained.
+
+This work was produced as research at the Centre for Information Security, Forensics and Cyber Resilience (C-ISFCR), PES University, Bengaluru, supervised by Prof. Preet Kanwal. If you use it in academic work, please cite it:
+
+```bibtex
+@software{hussain_frequency_forensics,
+  author = {Hussain, Taha},
+  title  = {Frequency-Domain Image Forensics},
+  year   = {2026},
+  url    = {https://github.com/Taha531/frequency-domain-image-forensics}
+}
+```
+
+**Not covered by this licence:** the datasets (not redistributed here, each carries its own terms) and the third-party detectors used for comparison — MesoNet, CNNDetection and Community Forensics — which remain under their own licences and are excluded from this repository.
